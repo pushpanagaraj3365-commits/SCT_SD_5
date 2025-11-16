@@ -1,0 +1,9 @@
+Product Name,Price,Rating
+Samsung Galaxy M14,₹12,999,4.1
+Redmi Note 12 Pro,₹24,999,4.3
+Realme Narzo 60,₹17,999,4.0
+iQOO Z7 5G,₹21,999,4.4
+Vivo Y27,₹14,999,4.2
+OnePlus Nord CE 3 Lite,₹19,999,4.3
+Poco M6 Pro,₹10,999,4.1
+OPPO A58,₹16,499,4.0
